@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://filebito.com/sitemap.xml
+
+# Bloqueia query strings para evitar duplicação de páginas indexadas
+# Resolve problemas "Cópia, Google e usuário selecionaram canônica diferente"
+Disallow: /*?*

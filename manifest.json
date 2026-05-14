@@ -1,0 +1,40 @@
+{
+  "name": "FileBito — Ferramentas Online Gratuitas",
+  "short_name": "FileBito",
+  "description": "50+ ferramentas online gratuitas para PDF, imagem, texto e QR Code. Tudo processado no seu navegador.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#ff6b35",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "productivity"],
+  "lang": "pt-BR",
+  "orientation": "portrait-primary",
+  "shortcuts": [
+    {
+      "name": "Comprimir PDF",
+      "short_name": "Comprimir PDF",
+      "url": "/comprimir-pdf/",
+      "icons": [{"src": "/assets/favicon.svg", "sizes": "any"}]
+    },
+    {
+      "name": "Comprimir Imagem",
+      "short_name": "Comprimir Imagem",
+      "url": "/comprimir-imagem/",
+      "icons": [{"src": "/assets/favicon.svg", "sizes": "any"}]
+    },
+    {
+      "name": "Remover Fundo",
+      "short_name": "Remover Fundo",
+      "url": "/remover-fundo/",
+      "icons": [{"src": "/assets/favicon.svg", "sizes": "any"}]
+    }
+  ]
+}

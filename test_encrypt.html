@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Test PDF Encrypt</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+</head>
+<body>
+<h2>PDF Encrypt/Decrypt Test</h2>
+<input type="file" id="f" accept=".pdf">
+<input type="password" id="pw" value="senha123" placeholder="senha">
+<button onclick="testProtect()">🔒 Proteger</button>
+<button onclick="testUnlock()">🔓 Desproteger</button>
+<pre id="log" style="background:#111;color:#0f0;padding:1rem;height:500px;overflow:auto;font-size:11px"></pre>
+
+<script>
+function log(msg) {
+  const el = document.getElementById('log');
+  el.textContent += new Date().toISOString().slice(11,23) + ' ' + msg + '\n';
+  el.scrollTop = el.scrollHeight;
+}
+
+// Wait for PDFLib to load
+function waitPDFLib() {
+  return new Promise(resolve => {
+    if (window.PDFLib) { resolve(); return; }
+    const check = setInterval(() => { if (window.PDFLib) { clearInterval(check); resolve(); } }, 50);
+  });
+}
+
+async function testProtect() {
+  const file = document.getElementById('f').files[0];
+  const pw = document.getElementById('pw').value;
+  if (!file) { log('Select a file first'); return; }
+  
+  log('=== PROTECT TEST ===');
+  log('File: ' + file.name + ' (' + file.size + ' bytes)');
+  
+  await waitPDFLib();
+  log('PDFLib loaded: ' + (!!window.PDFLib));
+  log('pdfEncrypt type: ' + typeof window.pdfEncrypt);
+  
+  if (typeof pdfEncrypt !== 'function') {
+    log('ERROR: pdfEncrypt not found! Loading tools.js...');
+    return;
+  }
+  
+  try {
+    log('Reading file...');
+    const bytes = new Uint8Array(await file.arrayBuffer());
+    log('File bytes: ' + bytes.length);
+    
+    log('Calling pdfEncrypt...');
+    const result = await pdfEncrypt(bytes, pw, pw);
+    log('pdfEncrypt returned: ' + (result ? result.byteLength || result.length : 'null') + ' bytes');
+    
+    // Download
+    const blob = new Blob([result], {type:'application/pdf'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = file.name.replace('.pdf', '_protected.pdf');
+    a.click();
+    log('✅ PROTECT SUCCESS - downloading');
+    
+    // Test that it requires password
+    try {
+      await PDFLib.PDFDocument.load(result);
+      log('❌ WARNING: opens without password!');
+    } catch(e) {
+      log('✅ Correctly requires password: ' + e.message.slice(0,50));
+    }
+  } catch(e) {
+    log('❌ ERROR in protect: ' + e.message);
+    log('Stack: ' + e.stack);
+  }
+}
+
+async function testUnlock() {
+  const file = document.getElementById('f').files[0];
+  const pw = document.getElementById('pw').value;
+  if (!file) { log('Select a file first'); return; }
+  
+  log('=== UNLOCK TEST ===');
+  await waitPDFLib();
+  
+  try {
+    const bytes = new Uint8Array(await file.arrayBuffer());
+    log('File bytes: ' + bytes.length);
+    log('Calling pdfUnlock...');
+    const result = await pdfUnlock(bytes, pw);
+    log('pdfUnlock returned: ' + (result ? result.byteLength || result.length : 'null') + ' bytes');
+    
+    const blob = new Blob([result], {type:'application/pdf'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = file.name.replace('.pdf', '_unlocked.pdf');
+    a.click();
+    log('✅ UNLOCK SUCCESS - downloading');
+  } catch(e) {
+    log('❌ ERROR in unlock: ' + e.message);
+    log('Stack: ' + e.stack);
+  }
+}
+</script>
+
+<script src="/js/tools.js?v=32"></script>
+</body>
+</html>

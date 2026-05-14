@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head><title>qpdf-wasm test</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+</head>
+<body>
+<h2>qpdf-wasm Browser Test</h2>
+<div id="log" style="font-family:monospace;white-space:pre;background:#f0f0f0;padding:1rem;height:400px;overflow:auto;font-size:12px"></div>
+<button onclick="runTest()" style="margin:1rem;padding:0.5rem 1rem;font-size:1rem">Run Test</button>
+<div id="downloads" style="margin:1rem"></div>
+
+<script type="module">
+function log(msg) {
+  const el = document.getElementById('log');
+  el.textContent += msg + '\n';
+  el.scrollTop = el.scrollHeight;
+  console.log(msg);
+}
+
+async function runTest() {
+  log('=== START ===');
+  
+  // 1. Create test PDF
+  const { PDFDocument, StandardFonts, rgb } = PDFLib;
+  const doc = await PDFDocument.create();
+  const font = await doc.embedFont(StandardFonts.Helvetica);
+  for (let i = 1; i <= 3; i++) {
+    const page = doc.addPage([400, 300]);
+    page.drawText(`Pagina ${i} - CONTEUDO SECRETO`, {x:50, y:200, size:18, font});
+    page.drawText(`Segunda linha pagina ${i}`, {x:50, y:160, size:12, font});
+  }
+  const pdfBytes = await doc.save();
+  log('1. PDF created: ' + pdfBytes.length + ' bytes, 3 pages');
+  
+  // Add download link for original
+  addDownload(pdfBytes, 'test_original.pdf');
+  
+  // 2. Load qpdf-wasm
+  log('2. Loading qpdf-wasm...');
+  const initFn = (await import('./js/qpdf.js')).default;
+  const qpdf = await initFn({
+    locateFile: (name) => `./js/${name}`,
+    print: (t) => log('   qpdf: ' + t),
+    printErr: (t) => log('   qpdf ERR: ' + t),
+  });
+  log('   qpdf loaded! Has FS: ' + !!qpdf.FS + ' Has callMain: ' + !!qpdf.callMain);
+  
+  // 3. Write PDF to virtual FS
+  qpdf.FS.writeFile('/input.pdf', new Uint8Array(pdfBytes));
+  log('3. Written to virtual FS');
+  
+  // 4. ENCRYPT
+  log('4. Encrypting...');
+  try {
+    qpdf.callMain([
+      '--encrypt', 'senha123', 'owner456', '128',
+      '--print=none', '--modify=none',
+      '--', '/input.pdf', '/protected.pdf'
+    ]);
+    const protBytes = qpdf.FS.readFile('/protected.pdf');
+    log('   Protected: ' + protBytes.length + ' bytes');
+    addDownload(protBytes, 'test_protected.pdf');
+    
+    // Verify requires password
+    try {
+      await PDFDocument.load(protBytes);
+      log('   ❌ No password needed!');
+    } catch(e) {
+      log('   ✅ Requires password: ' + e.message.slice(0,50));
+    }
+    
+    // 5. DECRYPT
+    log('5. Decrypting...');
+    qpdf.callMain([
+      '--decrypt',
+      '--password=senha123',
+      '/protected.pdf', '/decrypted.pdf'
+    ]);
+    const decBytes = qpdf.FS.readFile('/decrypted.pdf');
+    log('   Decrypted: ' + decBytes.length + ' bytes');
+    addDownload(decBytes, 'test_decrypted.pdf');
+    
+    const doc2 = await PDFDocument.load(decBytes);
+    log('   ✅ Decrypted pages: ' + doc2.getPageCount());
+    
+    log('\n✅ qpdf-wasm WORKS IN BROWSER!');
+  } catch(e) {
+    log('❌ Error: ' + e.message);
+  }
+}
+
+function addDownload(bytes, name) {
+  const blob = new Blob([bytes], {type:'application/pdf'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  a.textContent = '📄 ' + name;
+  a.style.cssText = 'display:block;margin:0.25rem 0;color:blue';
+  document.getElementById('downloads').appendChild(a);
+}
+
+window.runTest = runTest;
+</script>
+</body>
+</html>

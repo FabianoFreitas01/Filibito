@@ -1,0 +1,4151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://filebito.com/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/us/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/sa/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/aviso-legal/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/contato/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/br/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/us/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/sa/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/us/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/us/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/sa/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/fr/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/us/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/sa/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/de/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/us/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/sa/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/it/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/us/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/sa/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/sa/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/us/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/sa/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/jp/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/us/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/sa/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pl/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/us/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/sa/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/se/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/us/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/sa/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/tr/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/us/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/sa/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/id/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/us/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/sa/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/vn/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/us/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/sa/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+
+  <url>
+    <loc>https://filebito.com/juntar-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/juntar-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/juntar-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/merge-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/unir-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/fusionner-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-zusammenfuehren/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/unisci-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-samenvoegen/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/dividir-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/dividir-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/dividir-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/split-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/dividir-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/diviser-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-teilen/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/dividi-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-splitsen/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/comprimir-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/comprimir-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/comprimir-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/compress-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/comprimir-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/compresser-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-komprimieren/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/comprimi-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-comprimeren/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rotacionar-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/rotacionar-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/rotacionar-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/rotate-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/rotar-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/rotation-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-drehen/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/ruota-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-draaien/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/imagem-para-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/imagem-para-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/imagem-para-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/image-to-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/imagen-a-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/image-en-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/bild-zu-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/immagine-in-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/afbeelding-naar-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/comprimir-imagem/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/comprimir-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/comprimir-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/compress-image/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/comprimir-imagen/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/compresser-image/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/bild-komprimieren/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/comprimi-immagine/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/afbeelding-comprimeren/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/redimensionar-imagem/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/redimensionar-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/redimensionar-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/resize-image/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/redimensionar-imagen/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/redimensionner-image/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/bild-skalieren/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/ridimensiona-immagine/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/afbeelding-formaat/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/converter-imagem/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/converter-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/converter-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/convert-image/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/convertir-imagen/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/convertir-image/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/bild-konvertieren/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/converti-immagine/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/afbeelding-converteren/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/filtros-imagem/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/filtros-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/filtros-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/image-filters/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/filtros-imagen/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/filtres-image/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/bildfilter/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/filtri-immagine/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/afbeeldingsfilters/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/formatador-json/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/formatador-json/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/formatador-json/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/json-formatter/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/formateador-json/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/formateur-json/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/json-formatter/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/formattatore-json/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/json-formatter/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/base64/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/base64/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/base64/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/base64/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/base64/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/base64/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/base64/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/base64/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/base64/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/gerador-hash/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/gerador-hash/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/gerador-hash/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/hash-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/generador-hash/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/generateur-hash/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/hash-generator/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/hash-generator/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/hash-generator/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/gerador-senhas/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/gerador-senhas/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/gerador-senhas/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/password-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/generador-contrasenas/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/generateur-mots-de-passe/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/passwort-generator/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/generatore-password/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/wachtwoordgenerator/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/gerador-uuid/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/gerador-uuid/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/gerador-uuid/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/uuid-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/generador-uuid/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/generateur-uuid/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/uuid-generator/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/generatore-uuid/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/uuid-generator/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/conversor-cores/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/conversor-cores/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/conversor-cores/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/color-converter/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/conversor-colores/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/convertisseur-couleurs/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/farben-konverter/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/convertitore-colori/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/kleurenconverter/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/gerador-qr-code/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/gerador-qr-code/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/gerador-qr-code/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/qr-code-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/generador-qr/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/generateur-qr-code/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/qr-code-generator/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/generatore-qr-code/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/qr-code-generator/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/qr-code-pix/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/qr-code-pix/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/qr-code-pix/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/qr-code-pix/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/qr-code-pix/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/qr-code-pix/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/qr-code-pix/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/qr-code-pix/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/qr-code-pix/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/marca-dagua/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/marca-dagua/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/marca-dagua/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/watermark/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/marca-de-agua/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/filigrane/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/wasserzeichen/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/filigrana/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/watermerk/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rotacionar-espelhar/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/rotacionar-espelhar/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/rotacionar-espelhar/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/rotate-flip/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/rotar-voltear/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/rotation-miroir/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/drehen-spiegeln/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/ruota-specchia/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/draaien-spiegelen/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/recortar-imagem/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/recortar-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/recortar-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/crop-image/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/recortar-imagen/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/recadrer-image/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/bild-zuschneiden/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/ritaglia-immagine/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/afbeelding-bijsnijden/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/gerador-favicon/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/gerador-favicon/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/gerador-favicon/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/favicon-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/generador-favicon/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/generateur-favicon/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/favicon-generator/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/favicon-generator/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/favicon-generator/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/contador-texto/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/contador-texto/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/contador-texto/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/text-counter/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/contador-texto/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/compteur-texte/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/text-zaehler/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/contatore-testo/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/tekstteller/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/conversor-maiusculas/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/conversor-maiusculas/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/conversor-maiusculas/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/case-converter/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/conversor-mayusculas/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/convertisseur-majuscules/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/grosskleinschreibung/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/convertitore-maiuscole/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/hoofdletterconverter/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/comparar-textos/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/comparar-textos/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/comparar-textos/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/compare-texts/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/comparar-textos/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/comparer-textes/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/texte-vergleichen/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/confronta-testi/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/teksten-vergelijken/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/lorem-ipsum/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/lorem-ipsum/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/lorem-ipsum/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/lorem-ipsum/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/lorem-ipsum/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/lorem-ipsum/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/lorem-ipsum/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/lorem-ipsum/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/lorem-ipsum/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/gerador-slug/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/gerador-slug/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/gerador-slug/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/slug-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/generador-slug/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/generateur-slug/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/slug-generator/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/generatore-slug/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/slug-generator/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/tradutor-texto/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/tradutor-texto/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/tradutor-texto/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/text-translator/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/traductor-texto/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/traducteur-texte/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/textubersetzer/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/traduttore-testo/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/tekstvertaler/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/analisador-texto/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/analisador-texto/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/analisador-texto/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/text-analyzer/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/analizador-texto/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/analyseur-texte/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/text-analyzer/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/analizzatore-testo/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/tekstanalysator/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/buscar-substituir/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/buscar-substituir/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/buscar-substituir/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/find-replace/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/buscar-reemplazar/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/rechercher-remplacer/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/suchen-ersetzen/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/cerca-sostituisci/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/zoeken-vervangen/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/remover-duplicatas/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/remover-duplicatas/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/remover-duplicatas/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/remove-duplicates/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/eliminar-duplicados/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/supprimer-doublons/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/duplikate-entfernen/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/rimuovi-duplicati/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/duplicaten-verwijderen/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/ordenar-linhas/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/ordenar-linhas/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/ordenar-linhas/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/sort-lines/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/ordenar-lineas/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/trier-lignes/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/zeilen-sortieren/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/ordina-righe/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/regels-sorteren/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/extrair-emails/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/extrair-emails/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/extrair-emails/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/extract-emails/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/extraer-emails/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/extraire-emails/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/emails-extrahieren/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/estrai-email/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/emails-extraheren/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/markdown-preview/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/markdown-preview/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/markdown-preview/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/markdown-preview/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/markdown-preview/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/markdown-preview/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/markdown-vorschau/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/anteprima-markdown/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/markdown-voorbeeld/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/jwt-decoder/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/jwt-decoder/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/jwt-decoder/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/jwt-decoder/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/jwt-decoder/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/jwt-decoder/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/jwt-decoder/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/jwt-decoder/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/jwt-decoder/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/url-encode-decode/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/url-encode-decode/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/url-encode-decode/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/url-encode-decode/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/url-encode-decode/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/url-encode-decode/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/url-encode-decode/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/url-encode-decode/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/url-encode-decode/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/conversor-timestamp/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/conversor-timestamp/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/conversor-timestamp/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/timestamp-converter/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/conversor-timestamp/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/convertisseur-timestamp/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/timestamp-konverter/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/convertitore-timestamp/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/timestamp-converter/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/testador-regex/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/testador-regex/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/testador-regex/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/regex-tester/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/probador-regex/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/testeur-regex/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/regex-tester/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/tester-regex/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/regex-tester/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/minificar-css-js/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/minificar-css-js/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/minificar-css-js/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/css-js-minifier/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/minificar-css-js/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/minifier-css-js/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/css-js-minifier/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/css-js-minifier/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/css-js-minifier/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/preview-html/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/preview-html/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/preview-html/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/html-preview/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/vista-previa-html/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/apercu-html/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/html-vorschau/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/anteprima-html/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/html-voorbeeld/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/remover-fundo/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/remover-fundo/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/remover-fundo/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/remove-background/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/eliminar-fondo/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/supprimer-fond/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/hintergrund-entfernen/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/rimuovi-sfondo/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/achtergrond-verwijderen/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/gerador-memes/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/gerador-memes/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/gerador-memes/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/meme-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/generador-memes/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/generateur-memes/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/meme-generator/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/generatore-meme/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/meme-generator/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/marcar-imagem/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/marcar-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/marcar-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/stamp-image/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/marcar-imagen/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/marquer-image/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/bild-stempeln/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/timbra-immagine/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/afbeelding-stempelen/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/proteger-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/proteger-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/proteger-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/protect-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/proteger-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/proteger-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-schuetzen/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/proteggi-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-beveiligen/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/remover-senha-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/remover-senha-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/remover-senha-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/unlock-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/desbloquear-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/deverrouiller-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-entsperren/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/sblocca-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-ontgrendelen/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/gerador-codigo-barras/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/gerador-codigo-barras/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/gerador-codigo-barras/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/barcode-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/generador-codigo-barras/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/generateur-code-barres/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/barcode-generator/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/generatore-codice-barre/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/barcode-generator/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-para-jpg/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/pdf-para-jpg/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/pdf-para-jpg/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/pdf-to-jpg/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/pdf-a-jpg/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/pdf-en-jpg/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-zu-jpg/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/pdf-in-jpg/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-naar-jpg/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/extrair-texto-imagem/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/extrair-texto-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/extrair-texto-imagem/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/image-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/extraer-texto-imagen/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/extraire-texte-image/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/text-aus-bild/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/testo-da-immagine/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/tekst-uit-afbeelding/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/conversor-unidades/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/conversor-unidades/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/conversor-unidades/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/unit-converter/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/conversor-unidades/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/convertisseur-unites/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/einheiten-umrechner/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/convertitore-unita/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/eenhedenconverter/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/svg-para-png/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/svg-para-png/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/svg-para-png/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/svg-to-png/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/svg-a-png/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/svg-en-png/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/svg-zu-png/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/svg-in-png/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/svg-naar-png/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/gerador-gradiente-css/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/gerador-gradiente-css/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/gerador-gradiente-css/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/css-gradient-generator/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/generador-gradiente-css/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/generateur-degrade-css/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/css-verlauf-generator/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/generatore-gradiente-css/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/css-verloop-generator/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/calculadora-idade/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/calculadora-idade/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/calculadora-idade/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/age-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/calculadora-edad/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/calculateur-age/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/altersrechner/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/calcola-eta/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/leeftijd-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/verificar-forca-senha/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/verificar-forca-senha/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/verificar-forca-senha/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/password-strength-checker/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/verificar-fuerza-contrasena/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/verificateur-force-mot-de-passe/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/passwort-staerke-pruefer/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/controlla-forza-password/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/wachtwoord-sterkte-checker/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/ampliar-imagem-ia/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/ampliar-imagem-ia/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/ampliar-imagem-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/image-upscaler-ai/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/ampliar-imagen-ia/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/agrandissement-image-ia/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/bild-vergroesserer-ki/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/ingrandimento-immagine-ia/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/afbeelding-upscaler-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-para-word/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/pdf-para-word/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/pdf-para-word/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/pdf-to-word/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/pdf-a-word/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/pdf-en-word/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-zu-word/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/pdf-in-word/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-naar-word/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/comprimir-video/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/comprimir-video/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/comprimir-video/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/compress-video/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/comprimir-video/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/compresser-video/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/video-komprimieren/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/comprimi-video/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/video-comprimeren/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/conversor-moeda/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/conversor-moeda/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/conversor-moeda/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/currency-converter/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/conversor-moneda/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/convertisseur-monnaie/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/waehrungsrechner/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/convertitore-valuta/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/valuta-omrekenen/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/reorganizar-paginas-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/reorganizar-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/reorganizar-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/rearrange-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/reorganizar-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/reorganiser-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-seiten-anordnen/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/riorganizza-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-paginas-herordenen/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/excluir-paginas-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/excluir-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/excluir-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/delete-pdf-pages/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/eliminar-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/supprimer-pages-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-seiten-loeschen/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/elimina-pagine-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-paginas-verwijderen/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/extrair-paginas-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/extrair-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/extrair-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/extract-pdf-pages/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/extraer-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/extraire-pages-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-seiten-extrahieren/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/estrai-pagine-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-paginas-extraheren/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/numerar-paginas-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/numerar-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/numerar-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/add-page-numbers-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/numerar-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/numerotation-pages-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/seitenzahlen-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/numerazione-pagine-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/paginanummers-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/marca-dagua-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/marca-dagua-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/marca-dagua-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/pdf-watermark/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/marca-agua-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/filigrane-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/wasserzeichen-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/filigrana-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/watermerk-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/leitor-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/leitor-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/leitor-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/pdf-reader/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/lector-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/lecteur-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-reader/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/lettore-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-lezer/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/assinar-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/assinar-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/assinar-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/sign-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/firmar-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/signer-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-unterschreiben/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/firma-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-ondertekenen/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+  <url>
+    <loc>https://filebito.com/girar-paginas-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://filebito.com/girar-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://filebito.com/girar-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://filebito.com/rotate-pdf-pages/"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://filebito.com/rotar-paginas-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://filebito.com/rotation-pages-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://filebito.com/pdf-seiten-drehen/"/>
+    <xhtml:link rel="alternate" hreflang="it"        href="https://filebito.com/ruota-pagine-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://filebito.com/pdf-paginas-draaien/"/>
+    <xhtml:link rel="alternate" hreflang="ja"        href="https://filebito.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="pl"        href="https://filebito.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv"        href="https://filebito.com/se/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://filebito.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="id"        href="https://filebito.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi"        href="https://filebito.com/vn/"/>
+  </url>
+
+
+  <url>
+    <loc>https://filebito.com/merge-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/split-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/compress-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rotate-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/image-to-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/compress-image/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/resize-image/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/convert-image/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/image-filters/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/json-formatter/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/hash-generator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/password-generator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/uuid-generator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/color-converter/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/qr-code-generator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/watermark/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rotate-flip/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/crop-image/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/favicon-generator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/text-counter/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/case-converter/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/compare-texts/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/slug-generator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/text-translator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/text-analyzer/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/find-replace/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/remove-duplicates/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/sort-lines/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/extract-emails/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/timestamp-converter/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/regex-tester/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/css-js-minifier/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/html-preview/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/remove-background/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/meme-generator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/stamp-image/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/protect-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/unlock-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/barcode-generator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-to-jpg/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/image-to-text/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/unit-converter/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/svg-to-png/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/css-gradient-generator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/age-calculator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/password-strength-checker/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/image-upscaler-ai/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-to-word/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/compress-video/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/currency-converter/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rearrange-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/delete-pdf-pages/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/extract-pdf-pages/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/add-page-numbers-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-watermark/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-reader/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/sign-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rotate-pdf-pages/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+  </url>
+
+
+  <url>
+    <loc>https://filebito.com/unir-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rotar-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/imagen-a-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/comprimir-imagen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/redimensionar-imagen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/convertir-imagen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/filtros-imagen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/formateador-json/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generador-hash/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generador-contrasenas/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generador-uuid/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/conversor-colores/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generador-qr/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/marca-de-agua/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rotar-voltear/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/recortar-imagen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generador-favicon/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/conversor-mayusculas/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generador-slug/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/traductor-texto/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/analizador-texto/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/buscar-reemplazar/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/eliminar-duplicados/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/ordenar-lineas/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/extraer-emails/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/probador-regex/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/vista-previa-html/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/eliminar-fondo/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generador-memes/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/marcar-imagen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/desbloquear-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generador-codigo-barras/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-a-jpg/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/extraer-texto-imagen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/svg-a-png/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generador-gradiente-css/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/calculadora-edad/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/verificar-fuerza-contrasena/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/ampliar-imagen-ia/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-a-word/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/conversor-moneda/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/eliminar-paginas-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/extraer-paginas-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/marca-agua-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/lector-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/firmar-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rotar-paginas-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+
+  <url>
+    <loc>https://filebito.com/fusionner-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/diviser-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/compresser-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rotation-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/image-en-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/compresser-image/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/redimensionner-image/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/convertir-image/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/filtres-image/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/formateur-json/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generateur-hash/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generateur-mots-de-passe/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generateur-uuid/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/convertisseur-couleurs/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generateur-qr-code/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/filigrane/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rotation-miroir/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/recadrer-image/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generateur-favicon/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/compteur-texte/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/convertisseur-majuscules/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/comparer-textes/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generateur-slug/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/traducteur-texte/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/analyseur-texte/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rechercher-remplacer/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/supprimer-doublons/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/trier-lignes/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/extraire-emails/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/convertisseur-timestamp/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/testeur-regex/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/minifier-css-js/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/apercu-html/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/supprimer-fond/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generateur-memes/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/marquer-image/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/deverrouiller-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generateur-code-barres/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-en-jpg/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/extraire-texte-image/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/convertisseur-unites/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/svg-en-png/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generateur-degrade-css/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/calculateur-age/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/verificateur-force-mot-de-passe/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/agrandissement-image-ia/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-en-word/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/compresser-video/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/convertisseur-monnaie/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/reorganiser-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/supprimer-pages-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/extraire-pages-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/numerotation-pages-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/filigrane-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/lecteur-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/signer-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rotation-pages-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+
+  <url>
+    <loc>https://filebito.com/pdf-zusammenfuehren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-teilen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-komprimieren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-drehen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/bild-zu-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/bild-komprimieren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/bild-skalieren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/bild-konvertieren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/bildfilter/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/passwort-generator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/farben-konverter/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/wasserzeichen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/drehen-spiegeln/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/bild-zuschneiden/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/text-zaehler/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/grosskleinschreibung/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/texte-vergleichen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/textubersetzer/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/suchen-ersetzen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/duplikate-entfernen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/zeilen-sortieren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/emails-extrahieren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/markdown-vorschau/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/timestamp-konverter/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/html-vorschau/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/hintergrund-entfernen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/bild-stempeln/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-schuetzen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-entsperren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-zu-jpg/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/text-aus-bild/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/einheiten-umrechner/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/svg-zu-png/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/css-verlauf-generator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/altersrechner/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/passwort-staerke-pruefer/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/bild-vergroesserer-ki/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-zu-word/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/video-komprimieren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/waehrungsrechner/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-seiten-anordnen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-seiten-loeschen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-seiten-extrahieren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/seitenzahlen-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/wasserzeichen-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-unterschreiben/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-seiten-drehen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+
+  <url>
+    <loc>https://filebito.com/unisci-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/dividi-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/comprimi-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/ruota-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/immagine-in-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/comprimi-immagine/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/ridimensiona-immagine/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/converti-immagine/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/filtri-immagine/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/formattatore-json/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generatore-password/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generatore-uuid/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/convertitore-colori/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generatore-qr-code/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/filigrana/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/ruota-specchia/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/ritaglia-immagine/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/contatore-testo/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/convertitore-maiuscole/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/confronta-testi/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generatore-slug/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/traduttore-testo/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/analizzatore-testo/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/cerca-sostituisci/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rimuovi-duplicati/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/ordina-righe/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/estrai-email/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/anteprima-markdown/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/convertitore-timestamp/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/tester-regex/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/anteprima-html/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/rimuovi-sfondo/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generatore-meme/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/timbra-immagine/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/proteggi-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/sblocca-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generatore-codice-barre/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-in-jpg/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/testo-da-immagine/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/convertitore-unita/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/svg-in-png/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/generatore-gradiente-css/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/calcola-eta/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/controlla-forza-password/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/ingrandimento-immagine-ia/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-in-word/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/comprimi-video/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/convertitore-valuta/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/riorganizza-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/elimina-pagine-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/estrai-pagine-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/numerazione-pagine-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/filigrana-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/lettore-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/firma-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/ruota-pagine-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+
+  </url>
+
+
+  <url>
+    <loc>https://filebito.com/pdf-samenvoegen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-splitsen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-comprimeren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-draaien/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/afbeelding-naar-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/afbeelding-comprimeren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/afbeelding-formaat/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/afbeelding-converteren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/afbeeldingsfilters/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/wachtwoordgenerator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/kleurenconverter/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/watermerk/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/draaien-spiegelen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/afbeelding-bijsnijden/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/tekstteller/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/hoofdletterconverter/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/teksten-vergelijken/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/tekstvertaler/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/tekstanalysator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/zoeken-vervangen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/duplicaten-verwijderen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/regels-sorteren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/emails-extraheren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/markdown-voorbeeld/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/html-voorbeeld/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/achtergrond-verwijderen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/afbeelding-stempelen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-beveiligen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-ontgrendelen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-naar-jpg/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/tekst-uit-afbeelding/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/eenhedenconverter/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/svg-naar-png/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/css-verloop-generator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/leeftijd-calculator/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/wachtwoord-sterkte-checker/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/afbeelding-upscaler-ai/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-naar-word/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/video-comprimeren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/valuta-omrekenen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-paginas-herordenen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-paginas-verwijderen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-paginas-extraheren/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/paginanummers-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/watermerk-pdf/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-lezer/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-ondertekenen/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+  <url>
+    <loc>https://filebito.com/pdf-paginas-draaien/</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+
+  </url>
+
+
+</urlset>
